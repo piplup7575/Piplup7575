@@ -21,10 +21,10 @@ yippee
 <a href="https://github.com/Piplup7575/plutonium"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Piplup7575&repo=plutonium&theme=dark"></a>
 </p> -->
 
-<p align="center">
+<!--<p align="center">
     <img src="https://github-profile-trophy.vercel.app/?username=Piplup7575&theme=discord" alt="Piplup7575" />   
           </p> 
-<!--<p align="center"> 
+<p align="center"> 
   <img src="https://komarev.com/ghpvc/?username=Piplup7575&color=blue&label=Profile+Visitors" alt="Piplup7575" /> 
   <img src="https://img.shields.io/badge/Knows-JavaScript-blue/?logo=javascript&logoColor=warning&color=yellow" alt="js">
   <img src="https://img.shields.io/badge/Knows-HTML-blue/?logo=html5&logoColor=warning&color=orange" alt="html">
